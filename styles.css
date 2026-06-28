@@ -46,8 +46,6 @@ h1 em,h2 em { font-family: Georgia, serif; text-transform: none; font-weight: 40
 .land { fill: var(--deep); }
 .deich-line { fill: none; stroke: var(--paper); stroke-width: 4; stroke-dasharray: 7 13; opacity: .55; }
 .hero-bike { fill: none; stroke: var(--paper); stroke-width: 13; stroke-linecap: round; stroke-linejoin: round; filter: drop-shadow(10px 16px 0 rgba(7,63,58,.25)); }
-.open-pill { position: absolute; right: 6%; top: 6%; background: var(--paper); padding: 11px 15px; border-radius: 99px; font-size: 11px; font-weight: 850; text-transform: uppercase; letter-spacing: 1px; }
-.open-pill span { display: inline-block; width: 7px; height: 7px; background: #38a65b; border-radius: 50%; margin-right: 6px; }
 .hero-address { position: absolute; z-index: 3; bottom: 30px; left: 4vw; display: flex; gap: 30px; font-size: 11px; text-transform: uppercase; letter-spacing: 1px; }
 .hero-address span { color: var(--orange); font-weight: 900; }
 .hero-address strong { line-height: 1.5; }
@@ -62,10 +60,7 @@ h1 em,h2 em { font-family: Georgia, serif; text-transform: none; font-weight: 40
 .section-kicker.light { color: var(--lime); opacity: 1; }
 .workshop-grid { display: grid; grid-template-columns: 1.3fr 1fr; gap: 8vw; }
 .workshop h2,.pitstop h2,.location h2 { font-size: clamp(49px,6vw,91px); }
-.workshop-copy > p { font-family: Georgia, serif; font-size: 25px; line-height: 1.5; margin: 5px 0 70px; }
-.stats { border-top: 1px solid var(--line); display: grid; grid-template-columns: repeat(3,1fr); padding-top: 22px; gap: 18px; }
-.stats strong { display: block; font-size: 33px; color: var(--orange); }
-.stats span { font-size: 10px; text-transform: uppercase; font-weight: 800; letter-spacing: .7px; }
+.workshop-copy > p { font-family: Georgia, serif; font-size: 25px; line-height: 1.5; margin: 5px 0; }
 
 .bike-explorer { background: var(--deep); color: var(--paper); padding: 120px 6vw 70px; overflow: hidden; }
 .explorer-head { display: flex; justify-content: space-between; align-items: flex-end; }
@@ -110,7 +105,6 @@ h1 em,h2 em { font-family: Georgia, serif; text-transform: none; font-weight: 40
 .spark { position: absolute; color: var(--lime); font-size: 56px; }.spark-one{left:11%;top:15%;}.spark-two{right:12%;bottom:17%;font-size:34px;}
 
 .appointment { background: var(--lime); display: grid; grid-template-columns: .9fr 1.1fr; gap: 8vw; position: relative; }
-.appointment::before { content: ""; position: absolute; width: 180px; height: 180px; border: 2px solid rgba(16,43,43,.18); border-radius: 50%; left: -90px; bottom: 40px; }
 .appointment h2 { font-size: clamp(49px,6vw,91px); }
 .appointment-intro > p { max-width: 560px; margin: 38px 0 0; font: 21px/1.55 Georgia, serif; }
 .contact-options { display: grid; grid-template-columns: 1fr; gap: 12px; align-content: center; }
@@ -150,7 +144,7 @@ footer p{font:15px/1.5 Georgia,serif;opacity:.65;margin:0;}
 }
 @media (max-width: 560px) {
   h1 { font-size: 54px;letter-spacing:-3px; }.hero-copy{padding-top:60px}.hero-art{height:390px}.hero-address{bottom:410px}.hero-art .hero-bike{transform:translate(50px 210px) scale(1.1)}
-  .workshop h2,.pitstop h2,.appointment h2,.location h2,.bike-explorer h2{font-size:46px;letter-spacing:-3px}.stats{gap:8px}.stats strong{font-size:25px}.stats span{font-size:8px}.section-kicker{margin-bottom:35px}
+  .workshop h2,.pitstop h2,.appointment h2,.location h2,.bike-explorer h2{font-size:46px;letter-spacing:-3px}.section-kicker{margin-bottom:35px}
   .bike-explorer{padding:85px 4vw 55px}.bike-stage{margin-top:45px}.label-wheels{left:0;top:74%}.label-brakes{right:0;top:62%}.label-frame{left:33%;top:10%}.label-drive{left:45%;top:76%}.bike-label span{display:none}
   .service-card{grid-template-columns:28px 1fr;min-height:0}.service-icon{display:none}.service-card h3{font-size:23px}.pitstop-copy p,.appointment-intro>p{font-size:19px}.contact-option{padding:24px 22px;min-height:165px}.contact-option strong{font-size:23px}.contact-icon{width:40px;height:40px}.location-copy{padding:75px 6vw}footer{grid-template-columns:1fr;gap:25px}.footer-links{align-items:flex-start}.to-top{position:absolute;right:6vw}footer{position:relative}
 }
